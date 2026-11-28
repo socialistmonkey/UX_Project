@@ -1,6 +1,8 @@
-<img src="logo.png" width="220" alt="Image Bender icon">
+<img src="img/logo.png" width="220" alt="Image Bender icon">
 
 # Image Bender: a Mac app for corrupting images by hand without breaking the file
+
+![Image Bender in use: opening an image, corrupting it with the tools and exporting it](img/demo.gif)
 
 - Student: Luka Biniashvili
 - Platform: macOS desktop (Electron app)

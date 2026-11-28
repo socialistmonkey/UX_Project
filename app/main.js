@@ -1,6 +1,8 @@
 const { app, BrowserWindow, Menu, dialog, ipcMain, shell } = require('electron');
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
+const { execFile } = require('child_process');
 
 let win = null;
 const smokeArg = process.argv.find((a) => a.startsWith('--smoke='));
@@ -74,12 +76,24 @@ function buildMenu() {
 ipcMain.handle('open-dialog', async (_e, kind) => {
   const filters = kind === 'json' ? [{ name: 'Recipe files', extensions: ['json'] }]
     : kind === 'any' ? [{ name: 'All files', extensions: ['*'] }]
-    : [{ name: 'Images', extensions: ['bmp', 'tif', 'tiff', 'png', 'jpg', 'jpeg', 'gif', 'webp', 'avif', 'ppm', 'pgm', 'pnm', 'ico'] }, { name: 'All files', extensions: ['*'] }];
+    : [{ name: 'Images', extensions: ['bmp', 'tif', 'tiff', 'png', 'jpg', 'jpeg', 'gif', 'webp', 'avif', 'heic', 'heif', 'ppm', 'pgm', 'pnm', 'ico'] }, { name: 'All files', extensions: ['*'] }];
   const r = await dialog.showOpenDialog(win, {
     properties: kind === 'any' ? ['openFile'] : ['openFile', 'multiSelections'], filters,
   });
   if (r.canceled) return [];
   return r.filePaths.map((p) => ({ path: p, name: path.basename(p), data: fs.readFileSync(p) }));
+});
+
+// HEIC/HEIF (iPhone photos): Chromium can't decode them, so macOS's built-in sips turns them into a PNG.
+ipcMain.handle('heic-to-png', async (_e, data) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'imagebender-heic-'));
+  const src = path.join(dir, 'in.heic'), out = path.join(dir, 'out.png');
+  try {
+    fs.writeFileSync(src, Buffer.from(data));
+    await new Promise((res, rej) => execFile('/usr/bin/sips', ['-s', 'format', 'png', src, '--out', out], (err) => (err ? rej(err) : res())));
+    return fs.readFileSync(out);
+  } catch (e) { return null; }
+  finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });
 
 ipcMain.handle('read-file', async (_e, p) => ({ path: p, name: path.basename(p), data: fs.readFileSync(p) }));

@@ -1,7 +1,7 @@
 {
   "name": "image-bender",
   "productName": "Image Bender",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Safe-zone image corruption for glitch artists: hex-level edits and locked safe zones. Project version without the video studio and music features.",
   "main": "main.js",
   "author": "Luka Biniashvili",
@@ -51,7 +51,9 @@
               "public.tiff",
               "public.png",
               "public.jpeg",
-              "com.compuserve.gif"
+              "com.compuserve.gif",
+              "public.heic",
+              "public.heif"
             ]
           }
         ]

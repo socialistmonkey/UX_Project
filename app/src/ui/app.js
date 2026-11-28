@@ -50,6 +50,11 @@ const App = {
 
   // Open bytes as a Doc. Formats the editor can't touch directly (WebP, AVIF ...) are converted to BMP first.
   async docFromBytes(bytes, name) {
+    if (DB.isHEIC(bytes)) {
+      const px = await App.decodeToPixels(bytes);
+      if (!px) throw new DB.Unsupported('Could not read this HEIC photo. Open it in Preview and export it as JPEG or PNG.');
+      return { doc: await DB.open(DB.buildBMP(px.data, px.w, px.h), name.replace(/\.[^.]+$/, '') + '.bmp'), converted: true };
+    }
     try { return { doc: await DB.open(bytes, name), converted: false }; }
     catch (e) {
       if (!(e instanceof DB.Unsupported)) throw e;
@@ -69,7 +74,7 @@ const App = {
       App.tabs.push(tab);
       await App.activate(tab);
     } catch (e) {
-      if (e instanceof DB.Unsupported && DB.sniff(bytes) === null) { await App.offerRaw(bytes, name, path); return; }
+      if (e instanceof DB.Unsupported && DB.sniff(bytes) === null && !DB.isHEIC(bytes)) { await App.offerRaw(bytes, name, path); return; }
       console.error(e);
       App.toast(e instanceof DB.Unsupported ? e.message : 'Could not open ' + name + ': ' + e.message, 'bad');
     }
@@ -107,6 +112,11 @@ const App = {
   },
 
   async decodeToPixels(bytes) {
+    if (DB.isHEIC(bytes)) { // iPhone photos: macOS converts them to PNG first
+      const png = await window.api.heicToPng(bytes);
+      if (!png) return null;
+      bytes = new Uint8Array(png);
+    }
     try {
       const bmp = await createImageBitmap(new Blob([bytes]));
       const c = document.createElement('canvas'); c.width = bmp.width; c.height = bmp.height;

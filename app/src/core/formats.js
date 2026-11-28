@@ -276,6 +276,19 @@
     return null;
   };
 
+  // HEIC / HEIF (iPhone photos): an ISO box file whose 'ftyp' brand is one of the HEIF brands.
+  // Not editable directly (HEVC breaks into grey tiles), so the app converts it on open.
+  DB.isHEIC = function (b) {
+    if (!b || b.length < 12 || b[4] !== 0x66 || b[5] !== 0x74 || b[6] !== 0x79 || b[7] !== 0x70) return false;
+    const str = (o) => String.fromCharCode(b[o], b[o + 1], b[o + 2], b[o + 3]);
+    const major = str(8);
+    if (['heic', 'heix', 'hevc', 'hevx', 'heim', 'heis', 'hevm', 'hevs'].includes(major)) return true;
+    if (major !== 'mif1' && major !== 'msf1') return false;
+    const size = Math.min(b.length, (b[0] << 24 | b[1] << 16 | b[2] << 8 | b[3]) >>> 0);
+    const brands = []; for (let o = 16; o + 4 <= size; o += 4) brands.push(str(o));
+    return !brands.includes('avif') && !brands.includes('avis');
+  };
+
   DB.open = async function (bytes, name) {
     const kind = DB.sniff(bytes);
     if (!kind) throw new Unsupported("Image Bender doesn't recognise this file type.");

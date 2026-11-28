@@ -3,6 +3,7 @@ const { contextBridge, ipcRenderer, webUtils } = require('electron');
 contextBridge.exposeInMainWorld('api', {
   openDialog: (kind) => ipcRenderer.invoke('open-dialog', kind),
   readFile: (p) => ipcRenderer.invoke('read-file', p),
+  heicToPng: (data) => ipcRenderer.invoke('heic-to-png', data),
   saveFile: (opts) => ipcRenderer.invoke('save-file', opts),
   pickDir: (t) => ipcRenderer.invoke('pick-dir', t),
   listDir: (d) => ipcRenderer.invoke('list-dir', d),
