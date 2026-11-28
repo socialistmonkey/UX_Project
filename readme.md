@@ -1,8 +1,21 @@
-<img src="img/logo.png" width="220" alt="Image Bender icon">
+<div align="center">
 
-# Image Bender: a Mac app for corrupting images by hand without breaking the file
+<img src="img/logo.png" width="160" alt="Image Bender icon">
 
-![Image Bender in use: opening an image, corrupting it with the tools and exporting it](img/demo.gif)
+<h1>Image Bender</h1>
+
+A Mac app for corrupting images by hand without breaking the file.<br>
+Byte-level glitch tools with the dangerous parts locked, so the result always opens. No AI, just bytes.
+
+[Download](https://github.com/socialistmonkey/UX_Project/releases/latest) · [Prototype](https://www.figma.com/proto/pcAjQoWQ1kEq07wu0OsP3W/ux-project-image-bender?page-id=2%3A6&node-id=35-2&starting-point-node-id=35%3A2&scaling=min-zoom&content-scaling=fixed) · [Figma file](https://www.figma.com/design/pcAjQoWQ1kEq07wu0OsP3W/ux-project-image-bender) · [App code](app/)
+
+<br>
+
+<img src="img/demo.gif" width="900" alt="Image Bender in use: opening an image, corrupting it with the tools and exporting it">
+
+</div>
+
+## Project details
 
 - Student: Luka Biniashvili
 - Platform: macOS desktop (Electron app)
