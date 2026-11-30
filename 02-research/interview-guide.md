@@ -1,6 +1,6 @@
 # Step 2 · Interview guide
 
-I will run the interviews online. I post a short call for participants in a glitch art community (for example a subreddit), and people answer in writing (as a reply or a private message) or in a short chat. The ten questions are the same for everyone. I never mention my app idea. I ask about what people actually did, not what they would do, and I follow up with "why?" and "what happened then?". Questions 3 to 7 are the core.
+I ran the interviews in person with people around me who make or experiment with glitch art (classmates and friends from creative fields). Each talk took about 15 to 20 minutes. The ten questions are the same for everyone. I never mention my app idea during the interview. I ask about what people actually did, not what they would do, and I follow up with "why?" and "what happened then?". Questions 3 to 7 are the core.
 
 Task: making glitch art on purpose and saving the result so the file still opens.
 
@@ -15,15 +15,12 @@ Task: making glitch art on purpose and saving the result so the file still opens
 9. Was there something you expected to be able to do but could not?
 10. Is there anything I did not ask that matters? And may I contact you again later for a short test?
 
-## Post for the community
-> I am a design student doing research for a university course on how people make glitch art and databend files. I am not selling anything. If you have made glitch work, I would love to hear about your process. It takes about 10 to 15 minutes, and you can answer by message or in the comments, whatever you prefer. I will not use your name or username anywhere, only a code like P1. Message me if you would like to take part and I will send the questions.
+## Before I start
+> I am doing research for a university course on how people make glitch art and databend files. It takes about 15 minutes. I will take notes but not record anything, and I will not use your name, only a code like P1. You can skip any question or stop at any time. Is that okay?
 
 ## Rules I follow
-- Before posting, I read the community's rules on surveys and self-promotion. If posting is not allowed, I ask a moderator first.
-- I send the questions by private message, and the consent text above comes first.
-- I do not save usernames or links. Each person's answers go into a file with a code (P1, P2) and I paraphrase or quote only what they wrote about their work.
-- People can skip any question or stop at any time, and I say so before I start.
-- If someone is happy to do it, I also ask them to share their screen for five minutes while they use one glitch tool, so I have one observation of a real session.
-
-## AI use
-Claude helped draft the wording of the questions and the post. I chose the topic and the community, and I will change the questions if the first answers show they do not work.
+- I read the consent text above first and only continue if the person says yes.
+- I take written notes only: no audio, video or photos.
+- I do not write down names or contact details. Each person's answers go into a file with a code (P1, P2) and I paraphrase or quote only what they said about their work.
+- I do not show or describe my app before or during the interview, so the answers are about how people already work.
+- If someone is happy to do it, I also ask them to show me one glitch tool they use for five minutes, so I have one observation of a real session.

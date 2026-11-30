@@ -1,17 +1,22 @@
 # Step 3 · Persona
 
-Evidence-based: every trait must trace back to an interview (P-codes), not to imagination.
+Evidence-based: every line traces back to an interview note (P-codes). Nothing invented except the name.
 
-Name (invented): <name> · Role: <role> · Based on: <P1, P2, ...>
+## 1. Who
+Name (invented): <name> · Context: <one line: who they are, when and where they make glitch images> · Based on: <P-codes>
 
-## Goals
-- <goal> (evidence: P?)
+## 2. Goals
+- <goal> (P?)
+- <goal> (P?)
 
-## Frustrations
-- <frustration> (evidence: P?)
+## 3. Frustrations
+- <frustration> (P?)
+- <frustration> (P?)
 
-## Behaviour with the current tools
-- <what they do today> (evidence: P?)
+## 4. How they work today
+- <tools and habits> (P?)
+- <tools and habits> (P?)
 
-## Quote
-"<verbatim quote from an interview>"
+## 5. Quotes
+- "<verbatim quote>" (P?)
+- "<verbatim quote>" (P?)

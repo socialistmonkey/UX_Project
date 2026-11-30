@@ -55,6 +55,11 @@ Image Bender is one workspace, not a set of pages. The left panel picks what to 
 - Mac menu bar: File (Open, Open as Raw Pixels, Save File, Close Tab) · Edit (Undo, Redo, Cut, Copy, Paste, Find, Go to Offset) · View (Visual Mode, Hex Mode, zoom) · Window · Help (Keyboard Shortcuts, Welcome Tour, Open Recipes Folder)
 
 ## Main user flow (start to goal)
+
+The full flow with all states (empty, loading, error, success) and an action on every arrow is drawn on the FigJam research board (section "User flow"):
+
+![User flow: corrupt one image and export it so it still opens](img/image_bender_user_flow.png)
+
 Goal: corrupt one image and export it so it still opens.
 
 1. Start screen: press Open an image, or drop a file in. The workspace opens with the picture.
