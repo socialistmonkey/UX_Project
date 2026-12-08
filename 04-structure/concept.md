@@ -19,9 +19,9 @@ This follows my problem hypothesis from Step 1: filter apps feel like presets, a
 5. Export. The corrupted image is saved at its full size and still opens.
 
 ## Value proposition
-For creatives, artists and anyone who wants to experiment with images who want to damage a picture on purpose without losing the file, Image Bender is a Mac app that corrupts the real data of an image and locks the parts that would break it, so the result always opens. Unlike JPG Glitch, jpeg-butcher and DestroyPix, it protects the file while you corrupt it, keeps the original size and gives you control in plain language.
+For Nina, a student who glitches images for fun and jumps between many websites and apps to get the look she wants, Image Bender is a Mac app that puts many kinds of real glitch effects in one place with a live preview, so that she can try, undo and compare quickly and still get a file that opens. Unlike JPG Glitch, DestroyPix and the effect websites she uses now, it gives her many corruption methods in one app, keeps the original size and protects the file while she breaks it.
 
-(I will rewrite the "for who" part with the persona once the interviews are done.)
+The persona is in `03-define/persona.md`, the chosen How Might We question in `03-define/problem.md`.
 
 ## Why this concept (evidence)
 From my benchmark of three competitors (my own testing):
@@ -32,7 +32,11 @@ From my benchmark of three competitors (my own testing):
 
 From my references: hexglitcher has a "Safe Zone" for the start of the file, which shows that people want this kind of protection.
 
-Interview evidence: to add after the interviews (P-codes).
+From the interviews (insights in `03-define/insights.md`; N = 2 real interviews, P2 is synthetic and not counted):
+- People jump between many tools for one picture and nobody has one go-to tool (2 of 2: P1, P3). P1: "Sometimes I use 5/7 websites or apps to edit a pic I took." P3: "I would like to have all those type of tools in one place." This is why Image Bender puts recipes, many tool groups and a hex editor in one app.
+- They work by trial and error and judge only by the preview (2 of 2: P1, P3). This is why every tool shows the change live on the picture, with Undo and Hold to compare.
+- The process feels limited and slow, so they do it rarely (2 of 2: P1, P3). This is why there are one-click recipes for a quick first result, with deeper tools for more control.
+- Files breaking was my original main reason for the app, but only 1 of 2 real interviewees had that problem (P3, fixed with Ctrl+Z; also P2 synthetic). The safe zones still protect people who edit the data by hand, but they are no longer the main argument.
 
 ## What it will not do
 1. No AI. There are no AI filters and no AI generation.

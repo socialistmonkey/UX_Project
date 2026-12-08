@@ -31,14 +31,14 @@ Image Bender lets glitch artists corrupt an image byte by byte and lock safe zon
 ## Status
 - [x] Step 1 · Idea and references (due: session 2)
 - [x] Step 2 · Benchmark and interviews (due: session 3)
-- [ ] Step 3 · Insights, persona, journey map, problem (due: session 4)
+- [x] Step 3 · Insights, persona, journey map, problem (due: session 4)
 - [ ] Step 4 · Concept, sitemap, user flow, wireframes (due: session 5)
 - [ ] Step 5 · UI kit, screens, heuristic review (due: session 6)
 - [ ] Step 6 · Prototype, test, case study (due: final review)
 
 ## AI use (whole project)
 
-Tool: Claude (Anthropic). Every step file also says where AI was used.
+Tool: Claude (Anthropic).
 
 - Step 1: Claude helped me find glitch tools for the references and tidied the wording of idea.md and this README. I opened every link, took every screenshot and decided what goes in each Take and Avoid.
 - Step 2: Claude helped set up the benchmark table, wrote the first version of the interview questions and the post for online participants, drafted the patterns, gaps and fixes sections from my notes, and checked my files against the course slides. I tested all three competitors myself, counted the steps, took the screenshots and wrote the findings. The interviews are still to come.
