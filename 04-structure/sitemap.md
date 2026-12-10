@@ -80,3 +80,16 @@ Empty · loading · error · success · long content
 | Error | A tool the file cannot use stays in "Not for this file" and says why when pressed. A file that is not a picture asks what to do. A failed recipe or an edit that breaks the file shows a message. |
 | Success | A message after a recipe, a macro, a saved file or an exported picture, and the status bar says what just happened |
 | Long content | The History list on a long session, a long list of macros, the hex view on a large file, and the tool groups, which fold to keep the list short |
+
+## Wireframes
+
+Grey wireframes of the main flow, one per screen in flow order (Figma page 03):
+
+![01 start no picture yet](img/wireframes/01-start-no-picture-yet.png)
+![02 picture opened choose a recipe](img/wireframes/02-picture-opened-choose-a-recipe.png)
+![03 pixel sort chosen drag on the picture](img/wireframes/03-pixel-sort-chosen-drag-on-the-picture.png)
+![04 preview press apply to keep it](img/wireframes/04-preview-press-apply-to-keep-it.png)
+![05 locked tool on a jpeg error](img/wireframes/05-locked-tool-on-a-jpeg-error.png)
+![06 hex mode a locked byte is clicked](img/wireframes/06-hex-mode-a-locked-byte-is-clicked.png)
+![07 export menu open](img/wireframes/07-export-menu-open.png)
+![08 saved success](img/wireframes/08-saved-success.png)
