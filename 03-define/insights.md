@@ -19,3 +19,10 @@ How I count: N = 2 real interviews (P1, P3). P2 is a synthetic participant (see 
 
 ## Hypothesis that turned out wrong
 Before the interviews I thought the main problem was that files break and get lost, because that was my own experience when databending by hand, and I built Image Bender around locked safe zones. The interviews showed that this is only part of it: only 1 of 2 real people had files break (P3), and they fixed it with Ctrl+Z, while P1 never had a file break at all. What both real people struggled with was something else: tools scattered across many websites and apps, trial and error, and how much time it takes. Safe zones still matter for people who edit bytes by hand (P3, P2 synthetic), but the bigger need is one place with quick, live results.
+
+## What the hypothesis got right
+- Files really do break when you edit bytes by hand. P3 edits hex codes by hand and said files broke "many times".
+- JPEGs break easily. What surprised P3 most was how easy it is to corrupt a JPEG file. This is why the safe zones lock the parts that hold the file together (headers, sizes, tables).
+- People want a safety net. P3's safety net was Ctrl+Z, so a broken file costs them a step back, not the whole picture. That is why Image Bender keeps both the safe zones and undo.
+
+So safe zones stay in the app, but as a safety net under the main feature (many kinds of glitches in one place), not as the main feature.

@@ -1,5 +1,7 @@
 # References
 
+Laid out in Figma: [page 01 References](https://www.figma.com/design/pcAjQoWQ1kEq07wu0OsP3W/ux-project-image-bender?node-id=0-1).
+
 **AI use:** Claude helped me find glitch tools on the internet.
 
 ## Competitors (4)

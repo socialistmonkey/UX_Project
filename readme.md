@@ -32,7 +32,7 @@ Image Bender lets glitch artists corrupt an image byte by byte and lock safe zon
 - [x] Step 1 · Idea and references (due: session 2)
 - [x] Step 2 · Benchmark and interviews (due: session 3)
 - [x] Step 3 · Insights, persona, journey map, problem (due: session 4)
-- [ ] Step 4 · Concept, sitemap, user flow, wireframes (due: session 5)
+- [x] Step 4 · Concept, sitemap, user flow, wireframes (due: session 5)
 - [ ] Step 5 · UI kit, screens, heuristic review (due: session 6)
 - [ ] Step 6 · Prototype, test, case study (due: final review)
 

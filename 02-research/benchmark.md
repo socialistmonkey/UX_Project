@@ -1,5 +1,7 @@
 # Step 2 · Benchmark
 
+Laid out in Figma: [page 02 Research](https://www.figma.com/design/pcAjQoWQ1kEq07wu0OsP3W/ux-project-image-bender?node-id=2-2).
+
 Main task, phrased as a goal: I want to corrupt an image and export it so that it still opens.
 
 I tested three competitors on the same task with the same criteria. I counted every click from the first screen to the finished export and took a screenshot of each step (`img/`).

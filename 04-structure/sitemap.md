@@ -58,7 +58,7 @@ Image Bender is one workspace, not a set of pages. The left panel picks what to 
 
 The full flow with all states (empty, loading, error, success) and an action on every arrow is drawn on the FigJam research board (section "User flow"):
 
-![User flow: corrupt one image and export it so it still opens](img/image-bender-user-flow.png)
+![User flow: corrupt one image and export it so it still opens](img/user-flow.png)
 
 Goal: corrupt one image and export it so it still opens.
 

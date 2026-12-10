@@ -1,6 +1,6 @@
 # Step 4 · Concept
 
-8 sketches of the main screen: export to `img/sketches.png`.
+8 sketches of the main screen: Crazy 8s in `img/crazy8s.jpg`.
 
 ## Chosen concept
 Image Bender is a Mac app that lets you change the data inside an image file on purpose, without breaking the file. You can corrupt and damage a picture in an artistic way and still get a file that opens.
