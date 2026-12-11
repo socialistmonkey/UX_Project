@@ -39,6 +39,8 @@ No severity-3 problems in my own pass.
 ## Heuristic review: classmate (heuristics 1, 2, 3, 5, 9)
 Reviewer: one classmate, on the main journey in the prototype.
 
+**Work in progress, to be continued.** The classmate review has not been done yet.
+
 | Heuristic | Finding | Severity | Fix |
 |---|---|---|---|
 | 1 Visibility of system status | | | |

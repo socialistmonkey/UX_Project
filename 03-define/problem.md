@@ -11,4 +11,4 @@ Nina, a student who glitches images for fun, needs a quicker way to try many kin
 5. How might we keep the file working even when the changes are destructive?
 
 ## Chosen HMW
-Number 1, because it answers the strongest finding: both real interviewees (P1, P3) use many separate tools and neither has a go-to tool, and P3 asked directly for "all those type of tools in one place". It also includes the other insights, because one place for many glitches only works if the results show live (HMW 2) and are easy to undo (HMW 3). This is the question the 8 sketches in Step 4 answer.
+Number 1, because it answers the strongest finding: both real interviewees (P1, P3) use many separate tools and neither has a go-to tool, and P3 asked directly for "all those type of tools in one place". It also includes the other insights, because one place for many glitches only works if the results show live (HMW 2) and are easy to undo (HMW 3). This is the question the concept in Step 4 answers.

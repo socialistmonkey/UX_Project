@@ -71,5 +71,4 @@ Result (the exported image):
 | DestroyPix | Unclear if it corrupts or filters | Every effect is a mechanical corruption of the file data, with no filters and no AI |
 | DestroyPix | Old, buttons too small, no Mac version that works | A Mac app with clearly labelled tools |
 
-## AI use
-Claude helped set up this table and the outline for the md file. I did the testing, counted the steps and wrote the findings myself.
+

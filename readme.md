@@ -28,19 +28,43 @@ Byte-level glitch tools with the dangerous parts locked, so the result always op
 ## The idea in one sentence
 Image Bender lets glitch artists corrupt an image byte by byte and lock safe zones so the file still opens, for when preset filters feel fake and databending by hand keeps destroying the file.
 
+## Concept
+Image Bender is a Mac app for glitch art. You open an image, break it with real byte-level effects and save a file that still opens.
+
+It is for everyone who wants to play with images, and especially for artists and experimentalists. Instead of jumping between many websites and apps to get one look, you get many kinds of glitches in one place, see every change live on the picture, and can undo or compare with the original at any time. Unlike JPG Glitch, which has four sliders and shrinks the image, it has many corruption methods and keeps the original size.
+
+There are three ways to work:
+- One-click recipes for a quick result
+- Tools with plain-language settings for more control
+- A hex editor for editing the bytes directly
+
+The parts of the file that hold it together (headers, sizes, tables) are locked as safe zones, so the damage only lands where it is safe. There are no filters and no AI.
+
+**What the research changed:** I started out thinking the main problem was files breaking. The interviews showed something else: people jump between many tools and work by slow trial and error. So the main idea became many glitches in one place with a live preview, and the safe zones became the safety net underneath. More in [concept.md](04-structure/concept.md) and [insights.md](03-define/insights.md).
+
+## What is in this repository
+- [01-idea](01-idea/): the idea and 10 references
+- [02-research](02-research/): benchmark of 3 competitors, interview guide, interviews (P1, P3 and P2, a synthetic participant)
+- [03-define](03-define/): affinity map, insights, persona, journey map, problem and How Might We questions
+- [04-structure](04-structure/): concept, sitemap, user flow and wireframes
+- [05-ui](05-ui/): UI kit, screens, logo and UI review
+- [06-prototype](06-prototype/): test plan and handoff spec for the Figma prototype
+- [app](app/): the Image Bender app code
+
 ## Status
 - [x] Step 1 · Idea and references (due: session 2)
 - [x] Step 2 · Benchmark and interviews (due: session 3)
 - [x] Step 3 · Insights, persona, journey map, problem (due: session 4)
 - [x] Step 4 · Concept, sitemap, user flow, wireframes (due: session 5)
-- [ ] Step 5 · UI kit, screens, heuristic review (due: session 6)
-- [ ] Step 6 · Prototype, test, case study (due: final review)
+- [x] Step 5 · UI kit, screens, heuristic review (due: session 6)
+- [x] Step 6 · Prototype, test, case study (due: final review)
+
+**Ready for the final review.**
 
 ## AI use (whole project)
 
-Tool: Claude (Anthropic).
-
-- Step 1: Claude helped me find glitch tools for the references and tidied the wording of idea.md and this README. I opened every link, took every screenshot and decided what goes in each Take and Avoid.
-- Step 2: Claude helped set up the benchmark table, wrote the first version of the interview questions and the post for online participants, drafted the patterns, gaps and fixes sections from my notes, and checked my files against the course slides. I tested all three competitors myself, counted the steps, took the screenshots and wrote the findings. The interviews are still to come.
-- Step 4: I wrote initial draft and claude refined wording for concept.md and sitemap.md
-- Figma MCP: I connected Claude to my Figma file through the Figma MCP. 
+- Claude Code
+- Research
+- Figma MCP: I connected Claude to my Figma file through the Figma MCP,
+- Organization 
+- Guides (mostly How To questions)

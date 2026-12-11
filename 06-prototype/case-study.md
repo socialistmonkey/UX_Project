@@ -1,5 +1,7 @@
 # Step 6 · Case study
 
+**Work in progress, to be continued.**
+
 Eight slides, five minutes, mirroring the six project folders. Export the deck as `case-study.pdf` into this folder.
 
 1. Idea

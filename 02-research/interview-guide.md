@@ -1,6 +1,6 @@
 # Step 2 · Interview guide
 
-I ran the interviews in person with people around me who make or experiment with glitch art (classmates and friends from creative fields). Each talk took about 15 to 20 minutes. The ten questions are the same for everyone. I never mention my app idea during the interview. I ask about what people actually did, not what they would do, and I follow up with "why?" and "what happened then?". Questions 3 to 7 are the core.
+I ran the interviews in person with people around me who make or experiment with glitch art (classmates and friends from creative fields). The ten questions are the same for everyone. I never mention my app idea during the interview. I ask about what people actually did, not what they would do, and I follow up with "why?" and "what happened then?". Questions 3 to 7 are the core.
 
 Who took part: P1 and P3 are real people I interviewed in person. Image Bender is a niche, technical idea and I could not find a third person who databends images, so P2 is a synthetic participant built with Claude from how the online glitch art community describes its process. P2 is marked as synthetic in its file and counted separately in Step 3.
 

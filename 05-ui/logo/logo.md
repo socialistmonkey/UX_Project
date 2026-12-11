@@ -18,7 +18,4 @@ I made the corners transparent and put the tile on a 1024 x 1024 canvas with the
 ![Final icon](03-final-icon.png)
 
 ## Source file
-The Illustrator file is `logo-bent.ai` in this folder.
-
-## AI use
-I drew and corrupted the icon myself. Claude gave tips on the icon size, the layout steps and a list of corruption colours.
+The Illustrator file is `logo.ai` in this folder.

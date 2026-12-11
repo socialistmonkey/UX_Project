@@ -1,5 +1,7 @@
 # Step 6 · Test results
 
+**Work in progress, to be continued.** The usability tests have not been run yet.
+
 ## Results per tester
 
 | Task | T1 | T2 | T3 |

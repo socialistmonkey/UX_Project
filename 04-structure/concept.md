@@ -1,7 +1,5 @@
 # Step 4 · Concept
 
-8 sketches of the main screen: Crazy 8s in `img/crazy8s.jpg`.
-
 ## Chosen concept
 Image Bender is a Mac app that lets you change the data inside an image file on purpose, without breaking the file. You can corrupt and damage a picture in an artistic way and still get a file that opens.
 
@@ -19,7 +17,7 @@ This follows my problem hypothesis from Step 1: filter apps feel like presets, a
 5. Export. The corrupted image is saved at its full size and still opens.
 
 ## Value proposition
-For Nina, a student who glitches images for fun and jumps between many websites and apps to get the look she wants, Image Bender is a Mac app that puts many kinds of real glitch effects in one place with a live preview, so that she can try, undo and compare quickly and still get a file that opens. Unlike JPG Glitch, DestroyPix and the effect websites she uses now, it gives her many corruption methods in one app, keeps the original size and protects the file while she breaks it.
+For Nina, a student who glitches images for fun and jumps between many websites and apps to get the look she wants, Image Bender is a Mac app that puts many kinds of real glitch effects in one place with a live preview, so that she can try, undo and compare quickly and still get a file that opens. Unlike JPG Glitch, DestroyPix and the effect websites she uses now, it gives her many corruption methods in one app and protects the file while she breaks it, and unlike JPG Glitch it keeps the original size.
 
 The persona is in `03-define/persona.md`, the chosen How Might We question in `03-define/problem.md`.
 

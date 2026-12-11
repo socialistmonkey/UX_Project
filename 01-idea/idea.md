@@ -22,6 +22,3 @@ Corrupt one image and export it so that it still opens.
 1. No AI. There are no AI filters and no AI generation, and every effect is a mechanical corruption of the data.
 2. No video, music or animation. The video, datamosh, music-reactive and frame-by-frame animation features are out of scope for this course project, and I removed them from the project copy of the app.
 3. No general photo editing. There is no crop, colour correction or retouching.
-
-## AI use
-Claude helped tidy the wording. The idea, the app and the three things it will not do are mine.
